@@ -2,97 +2,140 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sites e cardápios digitais | Lucas Alves em Belo Horizonte</title>
-<meta name="description" content="Conheça dois projetos de Lucas Alves, teste um cardápio digital e um portal de oportunidades e peça um orçamento para o seu site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucas Alves | Desenvolvimento web em Belo Horizonte</title>
+<meta name="description" content="Como construí um cardápio com pedido simulado e um portal de vagas em BH. Veja os projetos em funcionamento e peça um orçamento.">
 <style>
-* {box-sizing:border-box}
-body {margin:0 auto;padding:0 6%;max-width:1300px;background:#faf8ef;color:#172441;font:17px/1.52 Arial,sans-serif}
-header,footer,.label {display:flex;align-items:center;justify-content:space-between;gap:12px}
-header {padding:25px 0;border-bottom:1px solid}
-strong {font-size:23px;letter-spacing:-1px}
-small,.label,h2 {font: bold 13px/1.45 'Courier New',monospace;text-transform:uppercase;letter-spacing:1px}
-section {display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:4%;padding:6% 0}
-h1,h3 {margin:0;font:normal clamp(54px,6.5vw,88px)/.99 Georgia,serif;letter-spacing:-.055em}
-em,a,.label {color:#233fb6}
-p {max-width:52ch;margin:22px 0 28px}
-section p {font-size:clamp(18px,1.55vw,21px);max-width:47ch}
-a {text-underline-offset:5px;font-weight:bold}
-a:hover {text-decoration-thickness:3px}
-a:focus-visible {outline:3px solid #a53712;outline-offset:6px}
-.cta {display:inline-flex;gap:30px;background:#233fb6;color:white;padding:15px 23px;border-radius:6px;text-decoration:none}
-.cta:hover {background:#172441}
-svg {width:100%;height:auto}
-h2 {border-bottom:2px solid;padding-bottom:12px;margin:0}
-.projects {display:grid;grid-template-columns:1fr 1fr}
-article {padding:32px 8% 36px 0;display:flex;flex-direction:column;align-items:flex-start}
-article+article {border-left:1px solid #aaaead;padding:32px 0 36px 8%}
-h3 {font-size:clamp(34px,3.5vw,48px);margin-top:18px}
-article p {margin:15px 0 20px}
-article a {margin-top:auto;padding:8px 0}
-footer {border-top:1px solid;padding:25px 0;font-size:15px}
-@media(max-width:760px) {
- header {padding:17px 0}
- header small {max-width:16ch;text-align:right;font-size:11px}
- section,.projects {display:block}
- section {padding:35px 0}
- svg {display:block;width:65%;max-width:260px;margin:28px auto 0}
- h1 {font-size:clamp(39px,10.9vw,67px)}
- article,article+article {padding:26px 0;border-left:none}
- article+article {border-top:1px solid #aaaead}
+* { box-sizing: border-box }
+body {
+  margin: auto; padding: 0 5%; max-width: 1350px;
+  font: 1rem/1.55 system-ui, sans-serif;
+  color: #17242b; background: #fdfdfc;
+}
+header, footer, nav { display: flex; align-items: center; gap: 1.3rem; flex-wrap: wrap }
+header, footer { justify-content: space-between; padding: 22px 0 }
+header { border-bottom: 1px solid #bbc5c6 }
+header strong { font-size: 1.18rem; letter-spacing: -.04em }
+a, summary { color: #006451; font-weight: 600; text-underline-offset: .24em }
+a:hover, summary:hover { color: #102520; text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #ae380f; outline-offset: 4px }
+.cta { padding: 11px 18px; background: #005d4c; color: white; border-radius: 4px; text-decoration: none }
+.cta:hover { background: #143832; color: white }
+h1,h2,p,figure { margin: 0 }
+h1,h2 { letter-spacing: -.045em; line-height: 1.1; font-weight: 650 }
+h1 { font-size: clamp(2rem,4.4vw,3.6rem) }
+h2 { font-size: clamp(1.7rem,2.45vw,2.2rem) }
+.intro { padding: clamp(36px,4vw,64px) 0 }
+.intro p { margin-top: 16px; max-width: 66ch; font-size: 1.16rem }
+article, section {
+  display: grid; grid-template-columns: 36% 59%; gap: 5%;
+  align-items: start; padding: 42px 0; border-top: 1px solid #859392;
+}
+article { grid-template-areas: "name image" "copy image"; grid-template-rows: auto 1fr; row-gap: 18px }
+.name { grid-area: name }
+.name p, figcaption,footer { font-size: .92rem; color: #46585e }
+.name p { margin-top: 6px }
+.copy { grid-area: copy }
+nav { margin-top: 16px; gap: 10px 22px }
+nav a { padding: 6px 0 }
+figure { grid-area: image; min-width: 0 }
+img { display: block; width: 100%; height: auto }
+figcaption { margin-top: 10px }
+details { margin-top: 12px }
+summary { cursor: pointer; padding: 6px 0 }
+details p, details img { margin-top: 12px }
+details img { max-width: 358px }
+section p { max-width: 64ch }
+section p + p { margin-top: 12px }
+footer { border-top: 1px solid #bbc5c6 }
+@media (max-width: 960px) {
+  article,section { grid-template-columns: 100%; gap: 18px; padding: 30px 0 }
+  article { grid-template-areas: "name" "image" "copy" }
+  .copy { max-width: 66ch }
+}
+@media (max-width: 560px) {
+  header { gap: 8px; padding: 15px 0 }
+  header strong { font-size: 1rem }
+  .cta { font-size: .9rem; padding: 12px 10px }
+  .intro p { font-size: 1.04rem }
+  figure { max-width: 420px }
+  footer { gap: 10px }
 }
 </style>
 </head>
 <body>
-<header><strong>Lucas Alves</strong><small>Belo Horizonte, MG</small></header>
+<header>
+  <strong>Lucas Alves</strong>
+  <a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site/">Pedir orçamento</a>
+</header>
 <main>
-<section aria-labelledby="titulo">
-  <div>
-    <h1 id="titulo">Sites e cardápios<br><em>para o seu negócio</em></h1>
-    <p>Crio páginas para quem quer mostrar produtos, receber pedidos pelo WhatsApp ou organizar um catálogo com filtros.</p>
-    <a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site">Pedir orçamento <span aria-hidden="true">↗</span></a>
+  <div class="intro">
+    <h1>Desenvolvimento web em BH</h1>
+    <p>Estudo Ciência da Computação na UNA e desenvolvo sites em Belo Horizonte. Escolhi dois projetos para mostrar como trabalho com catálogos, pedidos e filtros.</p>
   </div>
-  <svg viewBox="0 0 420 324" aria-hidden="true" fill="#faf8ef" stroke="#233fb6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-    <defs>
-      <path id="stripe" d="M0 0h40l0 58a20 20 0 0 1-40 0Z"/>
-    </defs>
-    <circle cx="212" cy="165" r="152" fill="#ffe198" stroke="none"/>
-    <path d="M21 295H399M58 100h304v195H58Z"/>
-    <path d="M78 139h156v131H78zM254 139h87v156h-87zM269 215v21M78 246h156"/>
-    <path d="M130 159l-26 26m39-20-20 20m192-9-32 32m37-19-15 15" stroke-width="3"/>
-    <path d="M111 245v-7a45 45 0 0 1 90 0v7M156 193v-8m-6 0h12M102 238h108"/>
-    <path d="M135 237v-21h42v21m-42-14q7 8 14 0t14 0t14 0M156 216v-9"/>
-    <g transform="translate(30 39)">
-      <use href="#stripe" x="0" fill="#233fb6"/>
-      <use href="#stripe" x="40" />
-      <use href="#stripe" x="80" fill="#233fb6"/>
-      <use href="#stripe" x="120" />
-      <use href="#stripe" x="160" fill="#233fb6"/>
-      <use href="#stripe" x="200" />
-      <use href="#stripe" x="240" fill="#233fb6"/>
-      <use href="#stripe" x="280" />
-      <use href="#stripe" x="320" fill="#233fb6"/>
-    </g>
-    <path d="M30 97h360"/>
-    <path fill="#ffe198" d="M318 213l65 34-29 6 16 30-15 8-16-31-19 22Z"/>
-  </svg>
-</section>
-<h2>Projetos para explorar</h2>
-<div class="projects">
-  <article>
-    <div class="label">01 / Demonstração fictícia</div>
-    <h3>Forno de Domingo</h3>
-    <p>Experimente adicionar um cookie e um brownie ao pedido. O cardápio desta confeitaria fictícia permite simular uma encomenda sem fazer uma compra.</p>
-    <a href="https://lucolivbr.github.io/demo-confeitaria/">Testar o cardápio <span aria-hidden="true">↗</span></a>
+  <article aria-labelledby="forno">
+    <div class="name">
+      <h2 id="forno">Forno de Domingo</h2>
+      <p>Confeitaria fictícia · Projeto conceitual</p>
+    </div>
+    <figure>
+      <img src="catalogo.webp" width="1097" height="432" alt="Cookie, brownie e cinnamon roll com preço e botão para adicionar cada doce.">
+      <figcaption>O cardápio no computador. No celular, os doces ficam um abaixo do outro.</figcaption>
+      <details>
+        <summary>Ver o pedido de R$ 26 no celular</summary>
+        <img loading="lazy" src="pedido.webp" width="358" height="661" alt="Pedido simulado de um cookie de R$ 12 e um brownie de R$ 14. A mensagem inclui o total e pergunta sobre a retirada.">
+      </details>
+    </figure>
+    <div class="copy">
+      <p>Ao adicionar um doce, você pode ajustar as quantidades e conferir o total. O site monta uma mensagem de WhatsApp no próprio navegador. A simulação termina ali, sem enviar o pedido ou cobrar nada.</p>
+      <nav aria-label="Forno de Domingo">
+        <a href="https://lucolivbr.github.io/demo-confeitaria/#cardapio">Testar o cardápio</a>
+        <a href="https://github.com/lucOlivbr/lucolivbr.github.io/blob/main/demo-confeitaria/index.html">Código no GitHub</a>
+      </nav>
+      <details>
+        <summary>Como o carrinho funciona</summary>
+        <p>Guardo as quantidades em memória. Ao mudar uma quantidade, o JavaScript recalcula o total. A mensagem só aparece quando você pede a prévia. Recarregar a página zera a seleção.</p>
+        <p>Usei uma janela nativa do navegador com seletores de quantidade. O total tem <code>aria-live</code> para que leitores de tela possam anunciar as mudanças.</p>
+      </details>
+    </div>
   </article>
-  <article>
-    <div class="label">02 / Projeto independente</div>
-    <h3>Giro de Trabalho BH</h3>
-    <p>Reúno vagas, freelas e estágios na Grande BH. Use os filtros para escolher uma oportunidade e consulte os detalhes na fonte original.</p>
-    <a href="https://giro-de-trabalho-bh.pages.dev/">Explorar o portal <span aria-hidden="true">↗</span></a>
+  <article aria-labelledby="giro">
+    <div class="name">
+      <h2 id="giro">Giro de Trabalho BH</h2>
+      <p>Projeto próprio · Curadoria de oportunidades</p>
+    </div>
+    <figure>
+      <img loading="lazy" src="topo.webp" width="1125" height="264" alt="Cabeçalho do Giro de Trabalho BH com a Igreja da Pampulha.">
+      <picture>
+        <source media="(max-width:560px)" srcset="filtro.webp" width="390" height="422">
+        <img loading="lazy" src="giro.webp" width="1140" height="310" alt="Filtro Estágios selecionado e uma vaga da Rede Mater Dei com link para a fonte.">
+      </picture>
+      <figcaption>Recortes da edição de 28/12/2026. A vaga pode já estar encerrada.</figcaption>
+    </figure>
+    <div class="copy">
+      <p>Separei o destaque da lista de vagas. Assim, o filtro “Estágios” muda só a lista de resultados. Cada vaga tem um link para conferir os requisitos na fonte.</p>
+      <nav aria-label="Giro de Trabalho BH">
+        <a href="https://giro-de-trabalho-bh.pages.dev/">Experimentar os filtros</a>
+      </nav>
+      <details>
+        <summary>Como organizei a lista</summary>
+        <p>Cada vaga já vem no HTML com uma categoria. Os botões mostram ou escondem os itens sem recarregar a página. O atributo <code>aria-pressed</code> indica qual filtro está ativo.</p>
+      </details>
+    </div>
   </article>
-</div>
+  <section aria-labelledby="escopo">
+    <h2 id="escopo">Antes do orçamento</h2>
+    <div>
+      <p>Me conte o que precisa aparecer no site e quem vai atualizar o conteúdo. No Forno, por exemplo, trocar um preço exige atualizar tanto o HTML do cardápio quanto a lista de preços em JavaScript. Se os preços mudam toda semana, vale combinar outro jeito de manter a lista.</p>
+      <p>O botão “Pedir orçamento” abre um formulário externo. Sua mensagem fica no meu painel e recebo um aviso para responder por e-mail. Não inclua senhas ou documentos.</p>
+      <details>
+        <summary>Como preparei esta página</summary>
+        <p>Usei HTML e CSS, sem scripts de rastreamento. As capturas em WebP ficam junto da página. No celular, o texto e as imagens passam para uma coluna e o recorte do filtro muda para a versão móvel.</p>
+        <p>Conferi o layout de 320 a 1280 pixels e percorri os links e as seções expansíveis pelo teclado.</p>
+      </details>
+    </div>
+  </section>
 </main>
-<footer>Lucas Alves <a href="https://www.linkedin.com/in/lucas-alves-oliveira-098237323/">LinkedIn <span aria-hidden="true">↗</span></a></footer>
+<footer>Lucas Alves · Belo Horizonte <a href="https://www.linkedin.com/in/lucas-alves-oliveira-098237323/">LinkedIn</a></footer>
 </body>
 </html>
