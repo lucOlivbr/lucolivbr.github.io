@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lucas Alves | Desenvolvimento web em Belo Horizonte</title>
-<meta name="description" content="Como construí um cardápio com pedido simulado e um portal de vagas em BH. Veja os projetos em funcionamento e peça um orçamento.">
+<title>Sites e cardápios para negócios | Lucas Alves</title>
+<meta name="description" content="Sites, cardápios digitais com pedidos pelo WhatsApp e catálogos com filtros. Conheça os serviços de Lucas Alves e peça um orçamento.">
 <style>
 * { box-sizing: border-box }
 body {
@@ -21,13 +21,13 @@ a:hover, summary:hover { color: #102520; text-decoration-thickness: 2px }
 :focus-visible { outline: 3px solid #ae380f; outline-offset: 4px }
 .cta { padding: 11px 18px; background: #005d4c; color: white; border-radius: 4px; text-decoration: none }
 .cta:hover { background: #143832; color: white }
-h1,h2,p,figure { margin: 0 }
-h1,h2 { letter-spacing: -.045em; line-height: 1.1; font-weight: 650 }
+h1,h2,h3,p,figure { margin: 0 }
+h1,h2,h3 { letter-spacing: -.045em; line-height: 1.1; font-weight: 650 }
 h1 { font-size: clamp(2rem,4.4vw,3.6rem) }
 h2 { font-size: clamp(1.7rem,2.45vw,2.2rem) }
 .intro { padding: clamp(36px,4vw,64px) 0 }
 .intro p { margin-top: 16px; max-width: 66ch; font-size: 1.16rem }
-article, section {
+article {
   display: grid; grid-template-columns: 36% 59%; gap: 5%;
   align-items: start; padding: 42px 0; border-top: 1px solid #859392;
 }
@@ -45,11 +45,9 @@ details { margin-top: 12px }
 summary { cursor: pointer; padding: 6px 0 }
 details p, details img { margin-top: 12px }
 details img { max-width: 358px }
-section p { max-width: 64ch }
-section p + p { margin-top: 12px }
 footer { border-top: 1px solid #bbc5c6 }
 @media (max-width: 960px) {
-  article,section { grid-template-columns: 100%; gap: 18px; padding: 30px 0 }
+  article { grid-template-columns: 100%; gap: 18px; padding: 30px 0 }
   article { grid-template-areas: "name" "image" "copy" }
   .copy { max-width: 66ch }
 }
@@ -61,21 +59,42 @@ footer { border-top: 1px solid #bbc5c6 }
   figure { max-width: 420px }
   footer { gap: 10px }
 }
+header nav { margin: 0; font-size: .92rem; gap: 16px }
+dl { display:grid; grid-template-columns: repeat(3,1fr); gap: 4%; margin: 32px 0 }
+dt { font-size: 1.18rem; font-weight: 650; letter-spacing: -.025em }
+dd { margin: 6px 0 0; color: #36494d }
+.cta { display:inline-block }
+#exemplos { padding: 26px 0 20px; border-top: 2px solid #17242b }
+h3 { font-size: 1.55rem }
+@media(max-width:760px) {
+  dl { grid-template-columns: 1fr; gap: 18px; margin: 22px 0 }
+  dd { margin-top: 2px }
+  header nav { font-size: .86rem; gap: 10px }
+  .intro p { font-size: 1rem }
+  dt { font-size: 1.08rem }
+}
 </style>
 </head>
 <body>
 <header>
   <strong>Lucas Alves</strong>
-  <a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site/">Pedir orçamento</a>
+  <nav aria-label="Nesta página"><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a></nav>
 </header>
 <main>
-  <div class="intro">
-    <h1>Desenvolvimento web em BH</h1>
-    <p>Estudo Ciência da Computação na UNA e desenvolvo sites em Belo Horizonte. Escolhi dois projetos para mostrar como trabalho com catálogos, pedidos e filtros.</p>
+  <div class="intro" id="servicos">
+    <h1>Sites e cardápios para o seu negócio</h1>
+    <p>Sou Lucas Alves, desenvolvedor em Belo Horizonte. Crio páginas para apresentar seu negócio, organizar produtos e receber pedidos pelo WhatsApp.</p>
+    <dl>
+      <div><dt>Site para seu negócio</dt><dd>Apresente seus serviços, horários e localização, com mapa e contato direto.</dd></div>
+      <div><dt>Cardápio digital</dt><dd>O cliente escolhe os itens, confere o total e abre o WhatsApp com o pedido pronto para enviar.</dd></div>
+      <div><dt>Catálogo com filtros</dt><dd>Organize produtos por categoria, com fotos, preços e filtros para facilitar a busca.</dd></div>
+    </dl>
+    <a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site/">Pedir orçamento</a>
   </div>
+  <h2 id="exemplos">Exemplos de projetos</h2>
   <article aria-labelledby="forno">
     <div class="name">
-      <h2 id="forno">Forno de Domingo</h2>
+      <h3 id="forno">Forno de Domingo</h3>
       <p>Confeitaria fictícia · Projeto conceitual</p>
     </div>
     <figure>
@@ -92,16 +111,11 @@ footer { border-top: 1px solid #bbc5c6 }
         <a href="https://lucolivbr.github.io/demo-confeitaria/#cardapio">Testar o cardápio</a>
         <a href="https://github.com/lucOlivbr/lucolivbr.github.io/blob/main/demo-confeitaria/index.html">Código no GitHub</a>
       </nav>
-      <details>
-        <summary>Como o carrinho funciona</summary>
-        <p>Guardo as quantidades em memória. Ao mudar uma quantidade, o JavaScript recalcula o total. A mensagem só aparece quando você pede a prévia. Recarregar a página zera a seleção.</p>
-        <p>Usei uma janela nativa do navegador com seletores de quantidade. O total tem <code>aria-live</code> para que leitores de tela possam anunciar as mudanças.</p>
-      </details>
     </div>
   </article>
   <article aria-labelledby="giro">
     <div class="name">
-      <h2 id="giro">Giro de Trabalho BH</h2>
+      <h3 id="giro">Giro de Trabalho BH</h3>
       <p>Projeto próprio · Curadoria de oportunidades</p>
     </div>
     <figure>
@@ -117,24 +131,9 @@ footer { border-top: 1px solid #bbc5c6 }
       <nav aria-label="Giro de Trabalho BH">
         <a href="https://giro-de-trabalho-bh.pages.dev/">Experimentar os filtros</a>
       </nav>
-      <details>
-        <summary>Como organizei a lista</summary>
-        <p>Cada vaga já vem no HTML com uma categoria. Os botões mostram ou escondem os itens sem recarregar a página. O atributo <code>aria-pressed</code> indica qual filtro está ativo.</p>
-      </details>
     </div>
   </article>
-  <section aria-labelledby="escopo">
-    <h2 id="escopo">Antes do orçamento</h2>
-    <div>
-      <p>Me conte o que precisa aparecer no site e quem vai atualizar o conteúdo. No Forno, por exemplo, trocar um preço exige atualizar tanto o HTML do cardápio quanto a lista de preços em JavaScript. Se os preços mudam toda semana, vale combinar outro jeito de manter a lista.</p>
-      <p>O botão “Pedir orçamento” abre um formulário externo. Sua mensagem fica no meu painel e recebo um aviso para responder por e-mail. Não inclua senhas ou documentos.</p>
-      <details>
-        <summary>Como preparei esta página</summary>
-        <p>Usei HTML e CSS, sem scripts de rastreamento. As capturas em WebP ficam junto da página. No celular, o texto e as imagens passam para uma coluna e o recorte do filtro muda para a versão móvel.</p>
-        <p>Conferi o layout de 320 a 1280 pixels e percorri os links e as seções expansíveis pelo teclado.</p>
-      </details>
-    </div>
-  </section>
+
 </main>
 <footer>Lucas Alves · Belo Horizonte <a href="https://www.linkedin.com/in/lucas-alves-oliveira-098237323/">LinkedIn</a></footer>
 </body>
