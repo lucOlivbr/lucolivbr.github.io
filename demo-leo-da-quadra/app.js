@@ -1,23 +1,17 @@
-'use strict';
-const tabs=Array.from(document.querySelectorAll('[role=tab]'));
-function activate(tab,focus=false){
- for(const candidate of tabs){
-  const active=candidate===tab;
-  candidate.setAttribute('aria-selected',String(active));
-  candidate.tabIndex=active?0:-1;
-  document.getElementById(candidate.getAttribute('aria-controls')).hidden=!active;
- }
- if(focus)tab.focus();
-}
-tabs.forEach((tab,i)=>{
- tab.addEventListener('click',()=>activate(tab));
- tab.addEventListener('keydown',e=>{
- let index;
- if(e.key==='ArrowRight')index=(i+1)%tabs.length;
- else if(e.key==='ArrowLeft')index=(i+tabs.length-1)%tabs.length;
- else if(e.key==='Home')index=0;
- else if(e.key==='End')index=tabs.length-1;
- else return;
- e.preventDefault();activate(tabs[index],true);
- });
+// Mantém o comportamento nativo de Enter e Espaço mesmo sem JavaScript.
+const categories = Array.from(document.querySelectorAll('.categories summary'));
+categories.forEach((summary, index) => {
+  summary.addEventListener('keydown', event => {
+    if (event.altKey || event.metaKey || event.ctrlKey) return;
+    const count = categories.length;
+    const keys = {
+      ArrowDown: (index + 1) % count,
+      ArrowUp: (index + count - 1) % count,
+      Home: 0,
+      End: count - 1
+    };
+    if (!Object.hasOwn(keys, event.key)) return;
+    event.preventDefault();
+    categories[keys[event.key]].focus();
+  });
 });

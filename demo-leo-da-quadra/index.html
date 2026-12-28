@@ -3,71 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
-<meta name="description" content="Léo da Quadra, comida caseira e petiscos no Barreiro, Belo Horizonte.">
-<meta name="theme-color" content="#9e2722">
-<title>Léo da Quadra • Restaurante no Barreiro</title>
+<title>Léo da Quadra | Restaurante no Barreiro, Belo Horizonte</title>
+<meta name="description" content="Comida mineira e petiscos de boteco na Rua Oliveira Lisboa, 107, no Barreiro. Consulte o cardápio de hoje, os horários de almoço e a rota.">
+<meta name="theme-color" content="#fff5dd">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/oleo.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="images/feijoada.jpg" as="image" fetchpriority="high">
+<link rel="preload" href="images/pf.jpg" as="image" fetchpriority="low">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head>
-<body>
+<body id="inicio">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<div class="preview">Prévia para avaliação · ainda não é o site oficial</div>
-<header class="header">
- <div class="wrap header-inner">
-  <a href="#inicio" class="mark"><span>Léo <span class="mark-accent">da Quadra</span></span><small>RESTAURANTE · BARREIRO</small></a>
-  <nav aria-label="Menu principal"><a href="#cardapio">Cardápio</a><a href="#historia">A casa</a><a href="#local">Como chegar</a></nav>
-  <a class="btn red desktop-contact" href="https://wa.me/5531996739688" target="_blank" rel="noopener noreferrer">WhatsApp</a>
- </div>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true">
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+ <symbol id="insta" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle fill="currentColor" stroke="none" cx="17.8" cy="6.4" r="1.35"/></symbol>
+ <symbol id="tel" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 2.5a14 14 0 0 0 6 6L16 14l5 2v3c0 2-2 3-4 2.5C10 20 4 14 2.5 7 2 5 3 3 5 3Z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M2 22l1.5-5A10 10 0 1 1 7 20.6Z"/><path fill="currentColor" stroke="none" d="M7 7q1-1 2-.5l1.5 3-1.2 1.6c.8 1.8 2 2.8 3.9 3.5l1.5-1.6 3 1.4c.2 2.1-1.3 3.4-3.6 3C10 16.4 4 10 7 7Z"/></symbol>
+</svg>
+<div class="notice">Prévia não oficial</div>
+<header class="wrap">
+ <a class="top-address" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9o%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo"><svg aria-hidden="true" class="ico"><use href="#pin"/></svg>Rua Oliveira Lisboa, 107</a>
+ <nav aria-label="Principal"><a href="#cardapio">Cardápio</a><a href="#casa">A casa</a><a href="#visita">Horários e local</a></nav>
+ <div class="social"><a href="tel:+5531996739688"><svg aria-hidden="true" class="ico"><use href="#tel"/></svg><span>(31) 99673-9688</span></a><a aria-label="Instagram do Léo da Quadra" href="https://www.instagram.com/leodaquadra_restaurante/"><svg aria-hidden="true" class="ico"><use href="#insta"/></svg></a></div>
 </header>
 <main id="conteudo">
- <section class="hero" id="inicio">
-  <div class="hero-copy">
-   <div class="hero-inner">
-    <p class="kicker"><span>BARREIRO</span><span>BELO HORIZONTE, MG</span></p>
-    <h1>Almoço com gosto de casa.</h1>
-    <p class="lead">Prato feito, comida mineira e petiscos no Léo da Quadra.</p>
-    <div class="actions"><a class="btn yellow" href="#cardapio">Ver cardápio</a><a class="btn outline" href="#local">Como chegar</a></div>
-    <p class="hero-address">Rua Oliveira Lisboa, 107 · Barreiro</p>
+ <section class="mast wrap" aria-labelledby="nome">
+  <p class="eyebrow">Restaurante <span>◆</span> Barreiro, BH</p>
+  <img class="drawing pan" src="images/panela.svg" alt="" width="234" height="189">
+  <h1 id="nome">Léo da Quadra</h1>
+  <img class="drawing pint" src="images/copo.svg" alt="" width="210" height="204">
+  <p class="tagline">Comida mineira e petiscos de boteco.</p>
+  <div class="actions">
+   <a class="button" aria-label="Cardápio de hoje pelo WhatsApp" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Pode%20me%20enviar%20o%20card%C3%A1pio%20e%20os%20pre%C3%A7os%20de%20hoje%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Cardápio de hoje</a>
+   <a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9o%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo"><svg aria-hidden="true" class="ico"><use href="#pin"/></svg>Como chegar</a>
+  </div>
+ </section>
+ <figure class="hero">
+  <img width="1300" height="867" fetchpriority="high" alt="Feijoada com couve, laranja, farofa, vinagrete e arroz" src="images/feijoada.jpg">
+  <a class="stamp" href="#visita" aria-label="Almoço de segunda a sábado a partir das 11h. Ver horários.">
+   <svg viewBox="0 0 180 180" aria-hidden="true">
+    <defs><path id="above" d="M25 90a65 65 0 0 1 130 0"/><path id="below" d="M14 90a76 76 0 0 0 152 0"/></defs>
+    <circle cx="90" cy="90" r="86" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <text><textPath href="#above" startOffset="50%">ALMOÇO</textPath></text>
+    <text><textPath href="#below" startOffset="50%">SEG A SÁB</textPath></text>
+    <circle cx="20" cy="90" r="3"/><circle cx="160" cy="90" r="3"/>
+   </svg>
+   <span aria-hidden="true">A partir<br>das 11h</span>
+  </a>
+  <figcaption>Fotos ilustrativas</figcaption>
+ </figure>
+ <section id="cardapio" class="menu wrap">
+  <div class="list">
+   <p class="eyebrow">Na mesa do Léo</p>
+   <h2>Cardápio</h2>
+   <p>Escolha o que vai à mesa e confira as opções e os preços de hoje pelo WhatsApp.</p>
+   <div class="categories">
+    <details name="categoria" open>
+     <summary>Almoço</summary>
+     <p>O almoço é de segunda a sábado, com comida caseira no prato feito. Vai de tropeiro ou feijoada? Pergunte se tem hoje.</p>
+     <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20O%20que%20tem%20pro%20almo%C3%A7o%20hoje%3F%20Pode%20me%20passar%20os%20valores%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar almoço</a>
+    </details>
+    <details name="categoria">
+     <summary>Petiscos</summary>
+     <p>Vai dividir uma porção com a turma? Confira os tira-gostos do dia e o horário da cozinha.</p>
+     <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Quais%20s%C3%A3o%20os%20petiscos%20e%20os%20pre%C3%A7os%20de%20hoje%3F%20At%C3%A9%20que%20horas%20a%20cozinha%20funciona%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar petiscos</a>
+    </details>
+    <details name="categoria">
+     <summary>Bebidas</summary>
+     <p>Pra acompanhar o almoço ou o tira-gosto, pergunte pelas cervejas e pelas opções sem álcool.</p>
+     <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Pode%20me%20passar%20as%20op%C3%A7%C3%B5es%20de%20bebidas%20e%20os%20pre%C3%A7os%20de%20hoje%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar bebidas</a>
+    </details>
    </div>
   </div>
-  <figure class="hero-image"><img src="images/pf.jpg" width="1500" height="1125" alt="Prato de comida brasileira com arroz, carne, farofa e ovo" fetchpriority="high"><figcaption>Foto ilustrativa</figcaption></figure>
+  <figure><img src="images/pf.jpg" alt="Prato feito de carne, ovo frito, farofa, feijão e arroz" width="1500" height="1125" loading="eager" decoding="async"></figure>
  </section>
- <div class="service-line"><div class="wrap service-inner"><span>COMIDA CASEIRA</span><span>ALMOÇO DE SEGUNDA A SÁBADO</span><span>PETISCOS DE BOTECO</span></div></div>
- <section class="wrap menu" id="cardapio">
-  <div class="section-heading"><div><p class="kicker solo">DO ALMOÇO AO BOTECO</p><h2>O que tem na mesa?</h2></div><p>Confira as opções do dia e os valores direto com o restaurante.</p></div>
-  <div class="menu-board">
-   <figure class="menu-image"><img src="images/feijoada.jpg" width="1300" height="867" alt="Feijoada com arroz, couve, farofa e laranja" loading="lazy"><figcaption>Foto ilustrativa</figcaption></figure>
-   <div class="choices">
-    <div class="menu-tabs" role="tablist" aria-label="Categorias">
-     <button id="tab-almoco" role="tab" type="button" aria-selected="true" aria-controls="almoco">Almoço</button>
-     <button id="tab-petiscos" role="tab" type="button" aria-selected="false" aria-controls="petiscos" tabindex="-1">Petiscos</button>
-     <button id="tab-bebidas" role="tab" type="button" aria-selected="false" aria-controls="bebidas" tabindex="-1">Bebidas</button>
-    </div>
-    <div role="tabpanel" id="almoco" aria-labelledby="tab-almoco"><h3>Prato feito &amp; comida mineira</h3><p>Almoço caseiro, tropeiro e feijoada. Pergunte quais pratos estão disponíveis hoje.</p><a class="menu-cta" href="https://wa.me/5531996739688?text=Ol%C3%A1%21%20Poderia%20me%20mandar%20o%20card%C3%A1pio%20do%20almo%C3%A7o%20de%20hoje%3F" target="_blank" rel="noopener noreferrer">Consultar almoço no WhatsApp</a></div>
-    <div role="tabpanel" id="petiscos" aria-labelledby="tab-petiscos" hidden><h3>Porções de boteco</h3><p>Petiscos e porções para compartilhar. Consulte as opções e o horário de atendimento.</p><a class="menu-cta" href="https://wa.me/5531996739688?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20as%20op%C3%A7%C3%B5es%20de%20petiscos%20e%20por%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer">Consultar petiscos no WhatsApp</a></div>
-    <div role="tabpanel" id="bebidas" aria-labelledby="tab-bebidas" hidden><h3>Para acompanhar</h3><p>Cervejas, drinks e opções sem álcool. Confira as bebidas disponíveis.</p><a class="menu-cta" href="https://wa.me/5531996739688?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20as%20op%C3%A7%C3%B5es%20de%20bebidas." target="_blank" rel="noopener noreferrer">Consultar bebidas no WhatsApp</a></div>
+ <section class="story" id="casa" aria-labelledby="dish">
+  <div class="wrap">
+   <div class="plate"><h2 id="dish">Di Juei</h2></div>
+   <div><p class="eyebrow">Comida di Buteco <span>◆</span> 2026</p>
+    <p>Da cozinha do Barreiro pro concurso de BH, o Léo da Quadra apresentou o <strong>Di Juei</strong> em 2026. O joelho de porco veio em postas, na canjiquinha com bacon e taioba na manteiga.</p>
+    <a class="link" href="https://comidadibuteco.com.br/buteco/leo-da-quadra/">Ver a foto no site do concurso</a>
    </div>
   </div>
- </section>
- <section id="historia" class="story">
-  <div class="wrap story-grid">
-   <div class="story-left"><p class="kicker solo">DA COZINHA DO BARREIRO</p><h2>De prato feito a prato de concurso.</h2></div>
-   <div class="story-right"><p>A cozinha do Léo da Quadra também faz parte da história do Comida di Buteco em Belo Horizonte.</p><div class="dish"><p class="dish-year">COMIDA DI BUTECO · 2026</p><h3>Di Juei</h3><p>Joelho de porco com canjiquinha, bacon e taioba na manteiga. Foi a receita apresentada pela casa na edição de 2026.</p><a href="https://comidadibuteco.com.br/buteco/leo-da-quadra/" target="_blank" rel="noopener noreferrer">Conheça o prato do concurso</a></div></div>
-  </div>
- </section>
- <section id="local" class="wrap location">
-  <div class="location-info"><p class="kicker solo">ESTAMOS NO BARREIRO</p><h2>Vem almoçar com a gente.</h2><address>Rua Oliveira Lisboa, 107<br>Barreiro, Belo Horizonte – MG<br>CEP 30640-470</address>
-  <div class="actions"><a class="btn red" href="https://www.google.com/maps/dir/?api=1&amp;destination=Leo%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo" target="_blank" rel="noopener noreferrer">Abrir rota no Maps</a><a class="btn dark-outline" href="https://www.instagram.com/leodaquadra_restaurante/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
-  <div class="hours"><h3>Horários de almoço</h3><dl><dt>Segunda a sexta</dt><dd>11h–14h30</dd><dt>Sábado</dt><dd>A partir das 11h</dd></dl><p>Para horário noturno, domingo e feriados, confirme com a casa.</p><a class="contact-link" href="https://wa.me/5531996739688?text=Ol%C3%A1%21%20Gostaria%20de%20confirmar%20o%20hor%C3%A1rio%20de%20funcionamento%20hoje." target="_blank" rel="noopener noreferrer">Confirmar horário</a></div>
- </section>
- <section class="contact">
-  <div class="wrap contact-inner"><div><h2>Fale com o Léo da Quadra.</h2><p>Cardápio, horários ou informações sobre a casa.</p></div><div><a class="btn yellow" href="https://wa.me/5531996739688" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a><a class="phone" href="tel:+5531996739688">(31) 99673-9688</a></div></div>
  </section>
 </main>
-<footer><div class="wrap footer-inner"><div><span class="footer-name">Léo da Quadra</span><p>Rua Oliveira Lisboa, 107 · Barreiro, BH</p><p>Beba com moderação.</p></div><div><p>Fotografias ilustrativas: <a href="https://www.pexels.com/photo/delicious-brazilian-feijoada-with-sides-32655177/" target="_blank" rel="noopener noreferrer">Daigoro Folz</a> e <a href="https://www.pexels.com/photo/traditional-brazilian-feijoada-with-sides-40646830/" target="_blank" rel="noopener noreferrer">Leo Luz Fotografia</a> / Pexels.</p><p><a href="https://portalbelohorizonte.com.br/o-que-fazer/comer-e-beber/restaurante/leo-da-quadra" target="_blank" rel="noopener noreferrer">Informações da casa</a> · <a href="#inicio">Voltar ao início</a></p></div></div></footer>
-<div class="mobile-bar"><a href="#cardapio">Cardápio</a><a href="#local">Como chegar</a><a href="https://wa.me/5531996739688" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+<footer id="visita">
+ <div class="wrap">
+  <div class="visit">
+   <div><h2>Onde fica</h2>
+    <address>Rua Oliveira Lisboa, 107<br>Barreiro, Belo Horizonte – MG</address>
+    <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9o%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo"><svg aria-hidden="true" class="ico"><use href="#pin"/></svg>Abrir rota no Maps</a>
+   </div>
+   <div><h2>Almoço</h2>
+    <dl><div><dt>Segunda a sexta</dt><dd>11h às 14h30</dd></div><div><dt>Sábado</dt><dd>A partir das 11h</dd></div></dl>
+    <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Pode%20me%20confirmar%20os%20hor%C3%A1rios%20de%20funcionamento%3F">Consultar outros horários</a>
+   </div>
+   <div><h2>Contato</h2>
+    <a class="phone" href="tel:+5531996739688">(31) 99673-9688</a>
+    <div class="contact"><a class="link" href="https://wa.me/5531996739688"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>WhatsApp</a><a class="link" href="https://www.instagram.com/leodaquadra_restaurante/"><svg aria-hidden="true" class="ico"><use href="#insta"/></svg>Instagram</a></div>
+   </div>
+  </div>
+  <div class="bottom"><a href="#inicio" aria-label="Léo da Quadra, voltar ao início">Léo da Quadra</a><a href="creditos.txt">Créditos</a></div>
+ </div>
+</footer>
 </body>
 </html>

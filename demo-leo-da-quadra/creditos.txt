@@ -1,0 +1,11 @@
+Léo da Quadra • Créditos
+
+Fotografias ilustrativas sob a licença Pexels
+https://www.pexels.com/license/
+Daigoro Folz — https://www.pexels.com/photo/delicious-brazilian-feijoada-with-sides-32655177/
+Leo Luz Fotografia — https://www.pexels.com/photo/traditional-brazilian-feijoada-with-sides-40646830/
+
+Tipografia • SIL Open Font License 1.1
+Oleo Script Swash Caps — Soytutype (fonts/oleoscriptswashcaps.txt)
+Fraunces — The Fraunces Project Authors (fonts/fraunces.txt)
+DM Sans — The DM Sans Project Authors (fonts/dmsans.txt)
