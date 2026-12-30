@@ -1,6 +1,6 @@
 # Portfólio — Lucas Alves Oliveira
 
-Portfólio de projetos de estudo em backend, dados e automação. Site estático com HTML e CSS, sem dependências externas.
+Portfólio de projetos de estudo em IA aplicada, backend e integração de dados. Site estático com HTML e CSS, sem dependências externas.
 
 ## Rodar localmente
 
@@ -12,8 +12,8 @@ GitHub Pages: `main`, pasta raiz (`/`).
 
 ## Projetos
 
-- [Cadastro de Usuário](https://github.com/lucOlivbr/cadastro-usuario)
-- [DataScope](https://github.com/lucOlivbr/DataScope)
-- [Vet Voice Agent](https://github.com/lucOlivbr/vet-voice-agent)
+- [Vet Voice Agent](https://github.com/lucOlivbr/vet-voice-agent): protótipo de voz e funções de agendamento, sem implantação comprovada.
+- [DataScope](https://github.com/lucOlivbr/DataScope): integração de dados públicos, validação e dashboard.
+- [Cadastro de Usuário](https://github.com/lucOlivbr/cadastro-usuario): API REST de estudo e testes de integração.
 
 Os diagramas representam os fluxos conceituais dos projetos, não dados de produção.
