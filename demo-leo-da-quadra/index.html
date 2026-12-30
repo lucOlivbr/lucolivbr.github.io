@@ -8,12 +8,11 @@
 <meta http-equiv="x-dns-prefetch-control" content="off">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
 <title>Léo da Quadra | Restaurante no Barreiro, Belo Horizonte</title>
-<meta name="description" content="Comida mineira e petiscos de boteco na Rua Oliveira Lisboa, 107, no Barreiro. Consulte o cardápio de hoje, os horários de almoço e a rota.">
+<meta name="description" content="Comida mineira e petiscos de boteco na Rua Oliveira Lisboa, 107, no Barreiro. Consulte o cardápio de almoço, os horários de almoço e a rota.">
 <meta name="theme-color" content="#fff5dd">
 <link rel="icon" href="images/icone.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/oleo.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="images/feijoada.jpg" as="image" fetchpriority="high">
-<link rel="preload" href="images/pf.jpg" as="image" fetchpriority="low">
+<link rel="preload" href="images/tropeiro.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head>
@@ -29,22 +28,22 @@
 <header class="wrap">
  <a class="top-address" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9o%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo"><svg aria-hidden="true" class="ico"><use href="#pin"/></svg>Rua Oliveira Lisboa, 107</a>
  <nav aria-label="Principal"><a href="#cardapio">Cardápio</a><a href="#casa">A casa</a><a href="#visita">Horários e local</a></nav>
- <div class="social"><a href="tel:+5531996739688"><svg aria-hidden="true" class="ico"><use href="#tel"/></svg><span>(31) 99673-9688</span></a><a aria-label="Instagram do Léo da Quadra" href="https://www.instagram.com/leodaquadra_restaurante/"><svg aria-hidden="true" class="ico"><use href="#insta"/></svg></a></div>
+ <div class="social"><a href="tel:+5531996739688" aria-label="Ligar para (31) 99673-9688"><svg aria-hidden="true" class="ico"><use href="#tel"/></svg><span>(31) 99673-9688</span></a><a aria-label="Instagram do Léo da Quadra" href="https://www.instagram.com/leodaquadra_restaurante/"><svg aria-hidden="true" class="ico"><use href="#insta"/></svg></a></div>
 </header>
 <main id="conteudo">
  <section class="mast wrap" aria-labelledby="nome">
-  <p class="eyebrow">Restaurante <span>◆</span> Barreiro, BH</p>
+  <p class="eyebrow">Restaurante <span aria-hidden="true">◆</span> Barreiro, BH</p>
   <img class="drawing pan" src="images/panela.svg" alt="" width="234" height="189">
   <h1 id="nome">Léo da Quadra</h1>
   <img class="drawing pint" src="images/copo.svg" alt="" width="210" height="204">
   <p class="tagline">Comida mineira e petiscos de boteco.</p>
   <div class="actions">
-   <a class="button" aria-label="Cardápio de hoje pelo WhatsApp" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Pode%20me%20enviar%20o%20card%C3%A1pio%20e%20os%20pre%C3%A7os%20de%20hoje%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Cardápio de hoje</a>
+   <a class="button" href="#cardapio"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v6q3 5 6 0V3M6 3v18m13 0V3c-4 1-5 7-5 11h5"/></svg>Ver cardápio</a>
    <a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9o%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo"><svg aria-hidden="true" class="ico"><use href="#pin"/></svg>Como chegar</a>
   </div>
  </section>
  <figure class="hero">
-  <img width="1300" height="867" fetchpriority="high" alt="Feijoada com couve, laranja, farofa, vinagrete e arroz" src="images/feijoada.jpg">
+  <img width="897" height="330" fetchpriority="high" alt="Tropeiro com ovo frito e linguiça" src="images/tropeiro.webp">
   <a class="stamp" href="#visita" aria-label="Almoço de segunda a sábado a partir das 11h. Ver horários.">
    <svg viewBox="0 0 180 180" aria-hidden="true">
     <defs><path id="above" d="M25 90a65 65 0 0 1 130 0"/><path id="below" d="M14 90a76 76 0 0 0 152 0"/></defs>
@@ -55,38 +54,90 @@
    </svg>
    <span aria-hidden="true">A partir<br>das 11h</span>
   </a>
-  <figcaption>Fotos ilustrativas</figcaption>
+  <figcaption>Tropeiro</figcaption>
  </figure>
- <section id="cardapio" class="menu wrap">
-  <div class="list">
-   <p class="eyebrow">Na mesa do Léo</p>
-   <h2>Cardápio</h2>
-   <p>Escolha o que vai à mesa e confira as opções e os preços de hoje pelo WhatsApp.</p>
-   <div class="categories">
-    <details name="categoria" open>
-     <summary>Almoço</summary>
-     <p>O almoço é de segunda a sábado, com comida caseira no prato feito. Vai de tropeiro ou feijoada? Pergunte se tem hoje.</p>
-     <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20O%20que%20tem%20pro%20almo%C3%A7o%20hoje%3F%20Pode%20me%20passar%20os%20valores%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar almoço</a>
-    </details>
+ <section id="cardapio" class="menu wrap" aria-labelledby="menu-title" tabindex="-1">
+  <div class="menu-title">
+   <p class="eyebrow">Almoço no Léo</p>
+   <h2 id="menu-title">Cardápio</h2>
+   <p>De segunda a sábado, a partir das 11h.</p>
+  </div>
+  <section class="dish tropeiro" aria-labelledby="tropeiro">
+   <div class="dish-name">
+    <h3 id="tropeiro">Tropeiro</h3>
+    <p>Arroz, ovo, couve e torresmo.</p>
+   </div>
+   <table aria-labelledby="tropeiro">
+    <thead><tr><th scope="col" class="option">Opções</th><th scope="col" aria-label="Pequeno">P</th><th scope="col" aria-label="Grande">G</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Lombo, frango ou linguiça</th><td>R$ 20</td><td>R$ 22</td></tr>
+     <tr><th scope="row">Boi</th><td>R$ 23</td><td>R$ 26</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="dish executivo" aria-labelledby="executivo">
+   <img src="images/executivo.webp" width="770" height="302" alt="Executivo com arroz, feijão e batata frita" decoding="async" loading="lazy">
+   <div class="dish-name">
+    <h3 id="executivo">Executivo</h3>
+    <p>Arroz, feijão e fritas.</p>
+   </div>
+   <table aria-labelledby="executivo">
+    <thead><tr><th scope="col" class="option">Opções</th><th scope="col" aria-label="Pequeno">P</th><th scope="col" aria-label="Grande">G</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Lombo, filé de frango ou linguiça</th><td>R$ 20</td><td>R$ 22</td></tr>
+     <tr><th scope="row">Tilápia ou picanha</th><td>R$ 28</td><td>R$ 30</td></tr>
+     <tr><th scope="row">Contrafilé ou omelete</th><td>R$ 23</td><td>R$ 26</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="dish kaol" aria-labelledby="kaol">
+   <img src="images/kaol.webp" width="770" height="335" alt="KAOL com ovo frito e linguiça em rodelas" decoding="async" loading="lazy">
+   <div class="dish-name">
+    <h3 id="kaol">KAOL</h3>
+    <p>Arroz, feijão, ovo, couve, linguiça e torresmo.</p>
+   </div>
+   <table aria-labelledby="kaol">
+    <thead><tr><th scope="col" class="option">Prato</th><th scope="col" aria-label="Pequeno">P</th><th scope="col" aria-label="Grande">G</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">KAOL</th><td>R$ 20</td><td>R$ 22</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <section class="dish espaguete" aria-labelledby="espaguete">
+   <img src="images/espaguete.webp" width="770" height="340" alt="Espaguete à bolonhesa coberto com queijo gratinado" decoding="async" loading="lazy">
+   <div class="dish-name">
+    <h3 id="espaguete">Espaguete</h3>
+    <p>Molho à bolonhesa e queijo gratinado.</p>
+   </div>
+   <table aria-labelledby="espaguete">
+    <thead><tr><th scope="col" class="option">Prato</th><th scope="col" aria-label="Pequeno">P</th><th scope="col" aria-label="Grande">G</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Espaguete</th><td>R$ 20</td><td>R$ 22</td></tr>
+    </tbody>
+   </table>
+  </section>
+  <div class="consult">
+   <p>Imagens do cardápio enviadas pelo restaurante.</p>
+   <a class="button" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Quais%20pratos%20do%20card%C3%A1pio%20est%C3%A3o%20dispon%C3%ADveis%20hoje%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar no WhatsApp</a>
+  </div>
+  <div class="categories">
     <details name="categoria">
      <summary>Petiscos</summary>
-     <p>Vai dividir uma porção com a turma? Confira os tira-gostos do dia e o horário da cozinha.</p>
+     <p>Pergunte pelos tira-gostos do dia e pelo horário da cozinha.</p>
      <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Quais%20s%C3%A3o%20os%20petiscos%20e%20os%20pre%C3%A7os%20de%20hoje%3F%20At%C3%A9%20que%20horas%20a%20cozinha%20funciona%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar petiscos</a>
     </details>
     <details name="categoria">
      <summary>Bebidas</summary>
-     <p>Pra acompanhar o almoço ou o tira-gosto, pergunte pelas cervejas e pelas opções sem álcool.</p>
+     <p>Consulte as cervejas e as opções sem álcool.</p>
      <a class="link" href="https://wa.me/5531996739688?text=Ol%C3%A1!%20Pode%20me%20passar%20as%20op%C3%A7%C3%B5es%20de%20bebidas%20e%20os%20pre%C3%A7os%20de%20hoje%3F"><svg aria-hidden="true" class="ico"><use href="#wa"/></svg>Consultar bebidas</a>
     </details>
-   </div>
   </div>
-  <figure><img src="images/pf.jpg" alt="Prato feito de carne, ovo frito, farofa, feijão e arroz" width="1500" height="1125" loading="eager" decoding="async"></figure>
  </section>
  <section class="story" id="casa" aria-labelledby="dish">
   <div class="wrap">
    <div class="plate"><h2 id="dish">Di Juei</h2></div>
-   <div><p class="eyebrow">Comida di Buteco <span>◆</span> 2026</p>
-    <p>Da cozinha do Barreiro pro concurso de BH, o Léo da Quadra apresentou o <strong>Di Juei</strong> em 2026. O joelho de porco veio em postas, na canjiquinha com bacon e taioba na manteiga.</p>
+   <div><p class="eyebrow">Comida di Buteco <span aria-hidden="true">◆</span> 2026</p>
+    <p>O Léo da Quadra participou do Comida di Buteco de BH com o <strong>Di Juei</strong>. O joelho de porco veio em postas, na canjiquinha com bacon e taioba na manteiga.</p>
     <a class="link" href="https://comidadibuteco.com.br/buteco/leo-da-quadra/">Ver a foto no site do concurso</a>
    </div>
   </div>
@@ -96,7 +147,7 @@
  <div class="wrap">
   <div class="visit">
    <div><h2>Onde fica</h2>
-    <address>Rua Oliveira Lisboa, 107<br>Barreiro, Belo Horizonte – MG</address>
+    <address>Rua Oliveira Lisboa, 107<br>Barreiro, Belo Horizonte · MG</address>
     <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9o%20da%20Quadra%2C%20Rua%20Oliveira%20Lisboa%2C%20107%2C%20Belo%20Horizonte&amp;destination_place_id=ChIJUyRGJeS9pgARu1F-1e9VJNo"><svg aria-hidden="true" class="ico"><use href="#pin"/></svg>Abrir rota no Maps</a>
    </div>
    <div><h2>Almoço</h2>
