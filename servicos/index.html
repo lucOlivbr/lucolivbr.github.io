@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sites, cardápios e automações | Lucas Alves</title>
-<meta name="description" content="Sites, cardápios, catálogos e avaliação de pequenos projetos de automação e IA aplicada. Conheça os serviços de Lucas Alves.">
+<meta name="description" content="Sites para negócios, cardápios digitais e catálogos com contato direto pelo WhatsApp. Veja exemplos interativos e solicite um orçamento de acordo com o seu projeto.">
 <style>
 * { box-sizing: border-box }
 body {
@@ -66,6 +66,16 @@ dd { margin: 6px 0 0; color: #36494d }
 .cta { display:inline-block }
 #exemplos { padding: 26px 0 20px; border-top: 2px solid #17242b }
 h3 { font-size: 1.55rem }
+.intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 22px }
+.intro-actions .cta, .next-step .cta { min-height: 44px; text-align: center }
+.intro-actions > a:not(.cta) { padding: 10px 0 }
+.intro .intro-note { font-size: .98rem; color: #46585e }
+.faq, .next-step { padding: 36px 0; border-top: 1px solid #859392; max-width: 72ch }
+.faq details { border-bottom: 1px solid #bbc5c6; padding: 0 0 12px }
+.faq summary { min-height: 44px; padding: 10px 0 }
+.faq details p { margin: 0 0 6px }
+.next-step p { margin: 12px 0 20px }
+@media(max-width:560px) { .intro-actions { gap: 8px 16px } .intro-actions > a { max-width: 100% } .faq,.next-step { padding: 28px 0 } }
 @media(max-width:760px) {
   dl { grid-template-columns: 1fr; gap: 18px; margin: 22px 0 }
   dd { margin-top: 2px }
@@ -78,21 +88,22 @@ h3 { font-size: 1.55rem }
 <body>
 <header>
   <strong>Lucas Alves</strong>
-  <nav aria-label="Nesta página"><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a></nav>
+  <nav aria-label="Nesta página"><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a><a href="#duvidas">Dúvidas</a></nav>
 </header>
 <main>
   <div class="intro" id="servicos">
-    <h1>Sites e automações para negócios</h1>
-    <p>Sou Lucas Alves, estudante de Ciência da Computação em Belo Horizonte. Crio páginas para apresentar negócios, organizar produtos e facilitar pedidos pelo WhatsApp.</p>
+    <h1>Mostre seu negócio e facilite pedidos pelo WhatsApp</h1>
+    <p>Seu cliente consulta produtos, preços e horários no celular. Quando quiser comprar ou tirar uma dúvida, encontra o contato ou monta a mensagem do pedido direto na página.</p>
+    <div class="intro-actions"><a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site/">Pedir orçamento</a><a href="https://lucolivbr.github.io/demo-confeitaria/#cardapio">Testar um cardápio interativo</a></div>
+    <p class="intro-note">Sou Lucas Alves, estudante de Ciência da Computação em Belo Horizonte. O orçamento é definido conforme a necessidade do negócio.</p>
     <dl>
       <div><dt>Site para seu negócio</dt><dd>Apresente seus serviços, horários e localização, com mapa e contato direto.</dd></div>
       <div><dt>Cardápio digital</dt><dd>O cliente escolhe os itens, confere o total e abre o WhatsApp com o pedido pronto para enviar.</dd></div>
       <div><dt>Catálogo com filtros</dt><dd>Organize produtos por categoria, com fotos, preços e filtros para facilitar a busca.</dd></div>
     </dl>
-    <p>Também avalio pequenos projetos de automação: integrar uma fonte de dados, transformar registros em relatórios ou testar um fluxo de atendimento com IA. Primeiro definimos o problema, os dados disponíveis e o que precisa ser validado, antes de propor integração com sistemas reais. <a href="../#projetos">Veja os projetos de estudo</a>.</p>
-    <p><a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site/">Pedir orçamento</a></p>
+    <p class="intro-note">Se precisar ir além do site, também avalio pequenos projetos de automação, como organizar dados em relatórios ou testar um fluxo de atendimento com IA. <a href="../#projetos">Veja meus projetos de estudo</a>.</p>
   </div>
-  <h2 id="exemplos">Exemplos de projetos</h2>
+  <h2 id="exemplos">Veja como funciona</h2>
   <article aria-labelledby="forno">
     <div class="name">
       <h3 id="forno">Forno de Domingo</h3>
@@ -100,14 +111,14 @@ h3 { font-size: 1.55rem }
     </div>
     <figure>
       <img src="catalogo.webp" width="1097" height="432" alt="Cookie, brownie e cinnamon roll com preço e botão para adicionar cada doce.">
-      <figcaption>O cardápio no computador. No celular, os doces ficam um abaixo do outro.</figcaption>
+      <figcaption>Captura do cardápio interativo: produtos, preços e botão de pedido. No celular, os itens ficam em uma coluna.</figcaption>
       <details>
-        <summary>Ver o pedido de R$ 26 no celular</summary>
+        <summary>Ver como fica a mensagem de um pedido no celular</summary>
         <img loading="lazy" src="pedido.webp" width="358" height="661" alt="Pedido simulado de um cookie de R$ 12 e um brownie de R$ 14. A mensagem inclui o total e pergunta sobre a retirada.">
       </details>
     </figure>
     <div class="copy">
-      <p>Ao adicionar um doce, você pode ajustar as quantidades e conferir o total. O site monta uma mensagem de WhatsApp no próprio navegador. A simulação termina ali, sem enviar o pedido ou cobrar nada.</p>
+      <p>Escolha um cookie e um brownie, confira o total de exemplo e veja a mensagem pronta. A demonstração mostra o fluxo, sem enviar pedido ou cobrar nada. Em um projeto contratado, o botão pode abrir o WhatsApp oficial do seu negócio.</p>
       <nav aria-label="Forno de Domingo">
         <a href="https://lucolivbr.github.io/demo-confeitaria/#cardapio">Testar o cardápio</a>
         <a href="https://github.com/lucOlivbr/lucolivbr.github.io/blob/main/demo-confeitaria/index.html">Código no GitHub</a>
@@ -134,6 +145,18 @@ h3 { font-size: 1.55rem }
       </nav>
     </div>
   </article>
+  <section class="faq" id="duvidas" aria-labelledby="faq-title">
+    <h2 id="faq-title">Antes de pedir um orçamento</h2>
+    <details><summary>Preciso ter domínio ou pagar hospedagem?</summary><p>Depende do projeto. Para um site simples, pode ser possível usar hospedagem gratuita. Domínio próprio e serviços pagos são opcionais ou combinados antes de começar, caso sejam necessários.</p></details>
+    <details><summary>O site recebe pagamentos e controla estoque?</summary><p>Nos cardápios simples, o cliente escolhe os itens e abre uma mensagem para o WhatsApp. O pedido é finalizado com o negócio. Pagamentos online, estoque e integrações exigem avaliação separada.</p></details>
+    <details><summary>Qual é o valor e quando fica pronto?</summary><p>O orçamento depende das seções, quantidade de produtos, fotos e integrações. Depois de entender o que você precisa, combino o valor, o prazo e o que está incluído antes de iniciar.</p></details>
+    <details><summary>Vou conseguir atualizar depois?</summary><p>No orçamento, combinamos como os produtos, horários e preços poderão ser atualizados. Se quiser, avaliamos um formato de manutenção ou melhorias futuras, sem contratação obrigatória.</p></details>
+  </section>
+  <section class="next-step" aria-labelledby="contato-title">
+    <h2 id="contato-title">O que você precisa para o seu negócio?</h2>
+    <p>Conte o que vende e como gostaria de receber os pedidos ou contatos. A partir disso, posso avaliar o projeto e os complementos que realmente fazem sentido. Não envie senhas ou dados de clientes.</p>
+    <a class="cta" href="https://orcamento-lucas-alves.workspace-de-4912.chatgpt.site/">Pedir orçamento</a>
+  </section>
 
 </main>
 <footer>Lucas Alves · Belo Horizonte <a href="https://www.linkedin.com/in/lucas-alves-oliveira-098237323/">LinkedIn</a></footer>
